@@ -1,0 +1,34 @@
+# --- Virtual Environments (Crucial) ---
+# Ignores the folder containing all your libraries
+landcover_env/
+landcover_gpu/
+venv/
+env/
+.env
+
+# --- Model Weights (Crucial) ---
+# Ignores large trained models (GitHub rejects files > 100MB)
+output/
+*.pth
+*.pt
+
+# --- Python Cache ---
+# Ignores compiled python files
+__pycache__/
+*.pyc
+
+# --- Datasets & Images ---
+# Ignores satellite images so you don't upload the whole dataset
+# You can comment these out with # if you WANT to upload test images
+*.jpg
+*.png
+*.zip
+
+# --- IDE & OS Settings ---
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- Exception (Optional) ---
+# If you want to force git to keep ONLY your specific test image:
+!test_image.jpg
